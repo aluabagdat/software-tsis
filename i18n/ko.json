@@ -74,19 +74,19 @@
     "kicker": "교과 과정",
     "title": "이수 과목",
     "lead": "지금까지 이수한 주요 대학 과목과 개인적으로 배운 점을 기록할 자리입니다.",
-    "todoLabel": "TODO — 개인 기록",
+    "todoLabel": "개인 메모",
     "itAuditTitle": "IT 감사 (IT Audit)",
     "itAuditDesc": "정보시스템 평가, 내부 통제, 보안 준수 및 운영 리스크 관리 방법을 다룹니다.",
-    "itAuditTodo": "TODO: IT 감사 수업에서 개인적으로 배운 내용을 추가하세요.",
+    "itAuditTodo": "다양한 실제 사례와 상황을 분석했습니다.",
     "gamificationTitle": "게이미피케이션 (Gamification)",
     "gamificationDesc": "게임 메커니즘, 피드백 루프, 진행 시스템이 비게임 분야에서 참여를 이끄는 방식을 탐구합니다.",
-    "gamificationTodo": "TODO: 게이미피케이션 수업에서 개인적으로 배운 내용을 추가하세요.",
+    "gamificationTodo": "게이미피케이션의 실제 적용 사례를 연구했습니다.",
     "turkishTitle": "터키어 (Turkish)",
     "turkishDesc": "기초 터키어 어휘, 문법, 발음 및 일상 의사소통 능력을 다룹니다.",
-    "turkishTodo": "TODO: 터키어 수업에서 개인적으로 배운 내용을 추가하세요.",
+    "turkishTodo": "현재 수준은 약 A2입니다.",
     "webDevTitle": "웹 개발 (Web Development)",
     "webDevDesc": "핵심 프론트엔드 표준을 활용해 구조화되고 반응형이며 접근성 높은 웹페이지를 제작하는 기초를 다룹니다.",
-    "webDevTodo": "TODO: 웹 개발 수업에서 개인적으로 배운 내용을 추가하세요."
+    "webDevTodo": "팀과 함께 기숙사 예약 프로젝트 SmartDorm을 만들었습니다."
   },
   "projects": {
     "kicker": "작업물",
@@ -97,9 +97,9 @@
     "portfolioDesc": "AI 보조 \"vibe coding\"으로 제작한 다국어 지원 및 반응형 접근성을 갖춘 가벼운 정적 개인 웹사이트입니다.",
     "portfolioLink": "홈 페이지 열기",
     "portfolioTodo": "TODO: 공개 후 안전한 저장소 링크와 제작 과정 메모를 추가하세요.",
-    "upcomingTitle": "TODO: 향후 프로젝트",
-    "upcomingMeta": "자리 표시자",
-    "upcomingDesc": "TODO: 대학 과제, 디자인 또는 앱·게임 개발 프로젝트와 안전한 공개 링크를 추가하세요."
+    "upcomingTitle": "SmartDorm",
+    "upcomingMeta": "팀 프로젝트 · Web Development 수업",
+    "upcomingDesc": "대학 기숙사를 위한 웹 프로젝트로, 거주자가 방, 식당 테이블, 도서관 좌석 등을 예약할 수 있습니다."
   },
   "hobbies": {
     "kicker": "교외 활동",
@@ -109,7 +109,7 @@
     "orchestraTitle": "Tumar Orchestra — KBTU",
     "orchestraRole": "대학교 오케스트라 회장",
     "orchestraDesc": "KBTU 대학교 오케스트라 \"Tumar Orchestra\"의 회장으로 활동하고 있습니다.",
-    "orchestraTodo": "TODO: 원할 경우 주요 연주회나 운영 역할을 추가하세요.",
+    "orchestraTodo": "2026년 초부터 회장을 맡고 있습니다. 오케스트라는 매년 약 400명 규모의 결산 연주회를 엽니다.",
     "achievementsHeading": "성과",
     "achBestStudentTitle": "2026 아시아 최고 학생상 (Best Student of Asia 2026)",
     "achBestStudentOrg": "\"Zhana Kazakhstan\" 공화국 혁신 센터 수여",
@@ -122,7 +122,7 @@
     "hobbyLanguagesDesc": "한국어와 터키어.",
     "hobbyDrawingTitle": "드로잉",
     "hobbyDrawingDesc": "창작 드로잉 및 스케치.",
-    "hobbyDrawingTodo": "TODO: 원할 경우 선호하는 드로잉 스타일이나 작품을 추가하세요."
+    "hobbyDrawingTodo": "스케치를 그립니다."
   },
   "footer": {
     "telegramLabel": "Telegram",

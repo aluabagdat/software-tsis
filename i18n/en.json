@@ -74,19 +74,19 @@
     "kicker": "Coursework",
     "title": "Subjects Completed",
     "lead": "Selected university subjects completed so far, with placeholders for personal takeaways.",
-    "todoLabel": "TODO — Personal notes",
+    "todoLabel": "Personal notes",
     "itAuditTitle": "IT Audit",
     "itAuditDesc": "Examines methods for evaluating information systems, internal controls, security compliance, and operational risk.",
-    "itAuditTodo": "TODO: Add what I personally learned in IT Audit.",
+    "itAuditTodo": "We worked through a range of real-life cases and situations.",
     "gamificationTitle": "Gamification",
     "gamificationDesc": "Explores how game mechanics, feedback loops, and progression systems support engagement in non-game contexts.",
-    "gamificationTodo": "TODO: Add what I personally learned in Gamification.",
+    "gamificationTodo": "We studied cases of gamification in practice.",
     "turkishTitle": "Turkish",
     "turkishDesc": "Covers foundational Turkish vocabulary, grammar, pronunciation, and everyday communication skills.",
-    "turkishTodo": "TODO: Add what I personally learned in Turkish.",
+    "turkishTodo": "My current level is about A2.",
     "webDevTitle": "Web Development",
     "webDevDesc": "Introduces building structured, responsive, and accessible web pages using core front-end standards.",
-    "webDevTodo": "TODO: Add what I personally learned in Web Development."
+    "webDevTodo": "With a team, I built SmartDorm, a dormitory booking project."
   },
   "projects": {
     "kicker": "Work",
@@ -97,9 +97,9 @@
     "portfolioDesc": "This personal website, built with AI-assisted \"vibe coding\" as a lightweight static site with multi-language support and accessible responsive pages.",
     "portfolioLink": "Open Home Page",
     "portfolioTodo": "TODO: Add a safe source repository link once published and personal notes on the build process.",
-    "upcomingTitle": "TODO: Future Projects",
-    "upcomingMeta": "Placeholder",
-    "upcomingDesc": "TODO: Add upcoming university, design, or app and game development projects with safe public links."
+    "upcomingTitle": "SmartDorm",
+    "upcomingMeta": "Team project · Web Development course",
+    "upcomingDesc": "A web project for a university dormitory where residents can book rooms, a table in the canteen, a place in the library and more." 
   },
   "hobbies": {
     "kicker": "Life Beyond Class",
@@ -109,7 +109,7 @@
     "orchestraTitle": "Tumar Orchestra — KBTU",
     "orchestraRole": "President of the university orchestra",
     "orchestraDesc": "Serving as President of the KBTU university orchestra \"Tumar Orchestra\".",
-    "orchestraTodo": "TODO: Add notable performances or team coordination details if desired.",
+    "orchestraTodo": "President since early 2026. Every year the orchestra gives a large reporting concert for about 400 people.",
     "achievementsHeading": "Achievements",
     "achBestStudentTitle": "Best Student of Asia 2026",
     "achBestStudentOrg": "Awarded by Republican Innovation Center \"Zhana Kazakhstan\"",
@@ -122,7 +122,7 @@
     "hobbyLanguagesDesc": "Korean and Turkish.",
     "hobbyDrawingTitle": "Drawing",
     "hobbyDrawingDesc": "Creative drawing and visual sketching.",
-    "hobbyDrawingTodo": "TODO: Add preferred media or selected original drawings if desired."
+    "hobbyDrawingTodo": "I draw sketches."
   },
   "footer": {
     "telegramLabel": "Telegram",

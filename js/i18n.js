@@ -29,7 +29,7 @@
       homeTitle: "Bagdat Alua — Personal Portfolio",
       homeDescription: "Personal portfolio website of Bagdat Alua, Information Systems student at KBTU.",
       educationTitle: "Education & Future Plans — Bagdat Alua",
-      educationDescription: "Academic background at KBTU (SITE, Information Systems, Year 3), Gymnasium No. 140, and future plans in app and game design and development.",
+      educationDescription: "Academic background at KBTU (SITE, Information Systems, Year 3), Gymnasium No. 140 named after Mukagali Makataev, and future plans in app and game design and development.",
       subjectsTitle: "Subjects Completed — Bagdat Alua",
       subjectsDescription: "Overview of completed university subjects: IT Audit, Gamification, Turkish, and Web Development.",
       projectsTitle: "Projects — Bagdat Alua",

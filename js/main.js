@@ -45,40 +45,71 @@
     });
   }
 
+  function applyStaggerDelays(items) {
+    var parentGroups = new Map();
+
+    items.forEach(function (el) {
+      var container = el.parentElement || document.body;
+      var count = parentGroups.get(container) || 0;
+      var delayMs = Math.min(count * 60, 180);
+      el.style.setProperty("--reveal-delay", delayMs + "ms");
+      parentGroups.set(container, count + 1);
+    });
+  }
+
   function setupScrollReveal() {
     var items = document.querySelectorAll("[data-reveal]");
     if (!items.length) {
       return;
     }
 
-    var prefersReduced =
+    var motionQuery =
       window.matchMedia &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.matchMedia("(prefers-reduced-motion: reduce)");
 
-    if (prefersReduced || !("IntersectionObserver" in window)) {
+    if ((motionQuery && motionQuery.matches) || !("IntersectionObserver" in window)) {
       items.forEach(function (el) {
         el.classList.add("is-visible");
       });
       return;
     }
 
+    applyStaggerDelays(items);
     document.documentElement.classList.add("js-enhanced");
 
     var observer = new IntersectionObserver(
       function (entries, obs) {
+        var batchIndex = 0;
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
+            if (!entry.target.style.getPropertyValue("--reveal-delay")) {
+              entry.target.style.setProperty("--reveal-delay", Math.min(batchIndex * 60, 180) + "ms");
+            }
             entry.target.classList.add("is-visible");
             obs.unobserve(entry.target);
+            batchIndex += 1;
           }
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+      { threshold: 0.08, rootMargin: "0px 0px -20px 0px" }
     );
 
     items.forEach(function (el) {
       observer.observe(el);
     });
+
+    if (motionQuery && typeof motionQuery.addEventListener === "function") {
+      motionQuery.addEventListener("change", function (event) {
+        if (event.matches) {
+          document.documentElement.classList.remove("js-enhanced");
+          items.forEach(function (el) {
+            el.style.removeProperty("--reveal-delay");
+            el.classList.add("is-visible");
+          });
+          observer.disconnect();
+        }
+      });
+    }
   }
 
   function init() {

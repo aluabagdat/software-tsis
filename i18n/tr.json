@@ -74,19 +74,19 @@
     "kicker": "Ders Programı",
     "title": "Tamamlanan Dersler",
     "lead": "Şimdiye kadar tamamlanan seçili üniversite dersleri ve kişisel değerlendirmeler için yer tutucular.",
-    "todoLabel": "TODO — Kişisel notlar",
+    "todoLabel": "Kişisel notlar",
     "itAuditTitle": "BT Denetimi (IT Audit)",
     "itAuditDesc": "Bilgi sistemlerinin değerlendirilmesi, iç kontroller, güvenlik uyumluluğu ve operasyonel risk yönetimi yöntemlerini inceler.",
-    "itAuditTodo": "TODO: BT Denetimi dersinde kişisel olarak neler öğrendiğimi ekle.",
+    "itAuditTodo": "Gerçek hayattan çeşitli vakaları ve durumları inceledik.",
     "gamificationTitle": "Oyunlaştırma (Gamification)",
     "gamificationDesc": "Oyun mekaniklerinin, geri bildirim döngülerinin ve ilerleme sistemlerinin oyun dışı alanlarda katılımı nasıl desteklediğini araştırır.",
-    "gamificationTodo": "TODO: Oyunlaştırma dersinde kişisel olarak neler öğrendiğimi ekle.",
+    "gamificationTodo": "Oyunlaştırmanın uygulamadaki vaka örneklerini inceledik.",
     "turkishTitle": "Türkçe",
     "turkishDesc": "Temel Türkçe kelime bilgisi, dil bilgisi, telaffuz ve günlük iletişim becerilerini kapsar.",
-    "turkishTodo": "TODO: Türkçe dersinde kişisel olarak neler öğrendiğimi ekle.",
+    "turkishTodo": "Şu anki seviyem yaklaşık A2.",
     "webDevTitle": "Web Geliştirme",
     "webDevDesc": "Temel ön yüz standartlarını kullanarak düzenli, duyarlı ve erişilebilir web sayfaları oluşturmaya giriş sağlar.",
-    "webDevTodo": "TODO: Web Geliştirme dersinde kişisel olarak neler öğrendiğimi ekle."
+    "webDevTodo": "Bir ekiple yurt rezervasyon projesi SmartDorm'u geliştirdik."
   },
   "projects": {
     "kicker": "Çalışmalar",
@@ -97,9 +97,9 @@
     "portfolioDesc": "Çok dilli desteğe ve erişilebilir duyarlı sayfalara sahip, yapay zekâ destekli \"vibe coding\" ile oluşturulmuş hafif statik kişisel web sitesi.",
     "portfolioLink": "Ana Sayfayı Aç",
     "portfolioTodo": "TODO: Yayınlandıktan sonra güvenli kaynak deposu bağlantısını ve geliştirme sürecine dair kişisel notları ekleyin.",
-    "upcomingTitle": "TODO: Gelecek Projeler",
-    "upcomingMeta": "Yer tutucu",
-    "upcomingDesc": "TODO: Üniversite, tasarım veya uygulama ve oyun geliştirme projelerini güvenli genel bağlantılarla ekleyin."
+    "upcomingTitle": "SmartDorm",
+    "upcomingMeta": "Ekip projesi · Web Development dersi",
+    "upcomingDesc": "Üniversite yurdu için bir web projesi: öğrenciler oda, yemekhanede masa, kütüphanede yer ve daha fazlasını rezerve edebilir."
   },
   "hobbies": {
     "kicker": "Ders Dışı Yaşam",
@@ -109,7 +109,7 @@
     "orchestraTitle": "Tumar Orchestra — KBTU",
     "orchestraRole": "Üniversite orkestrası başkanı",
     "orchestraDesc": "KBTU üniversite orkestrası \"Tumar Orchestra\" başkanı olarak görev almak.",
-    "orchestraTodo": "TODO: İstenirse öne çıkan konserler veya organizasyon görevleri eklenebilir.",
+    "orchestraTodo": "2026 başından beri başkanım. Orkestra her yıl yaklaşık 400 kişilik büyük bir yıl sonu konseri verir.",
     "achievementsHeading": "Başarılar",
     "achBestStudentTitle": "Asya'nın En İyi Öğrencisi 2026 (Best Student of Asia 2026)",
     "achBestStudentOrg": "\"Zhana Kazakhstan\" Cumhuriyet İnovasyon Merkezi tarafından verildi",
@@ -122,7 +122,7 @@
     "hobbyLanguagesDesc": "Korece ve Türkçe.",
     "hobbyDrawingTitle": "Çizim",
     "hobbyDrawingDesc": "Yaratıcı çizim ve eskiz çalışmaları.",
-    "hobbyDrawingTodo": "TODO: İstenirse tercih edilen çizim tekniği veya seçili eserler eklenebilir."
+    "hobbyDrawingTodo": "Eskiz çiziyorum."
   },
   "footer": {
     "telegramLabel": "Telegram",

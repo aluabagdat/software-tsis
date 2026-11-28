@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Bagdat Alua illustrated avatar</title>
+  <desc id="avatarDesc">Minimal geometric portrait illustration representing a student designer, developer, and orchestra musician.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="coatGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+
+  <rect width="320" height="320" rx="28" fill="url(#bgGrad)" />
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#cbd5e1" stroke-width="1" opacity="0.6">
+    <line x1="0" y1="80" x2="320" y2="80" />
+    <line x1="0" y1="240" x2="320" y2="240" />
+    <line x1="80" y1="0" x2="80" y2="320" />
+    <line x1="240" y1="0" x2="240" y2="320" />
+  </g>
+
+  <!-- Subtle acoustic / design arc motif -->
+  <circle cx="160" cy="148" r="102" fill="none" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="6 6" />
+  <circle cx="160" cy="148" r="84" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+
+  <!-- Hair back layer -->
+  <path d="M104 146 C104 98, 128 74, 160 74 C192 74, 216 98, 216 146 L220 202 C220 212, 208 218, 198 218 L122 218 C112 218, 100 212, 100 202 Z" fill="#1e293b" />
+
+  <!-- Shoulders / blazer -->
+  <path d="M68 298 C72 246, 108 222, 160 222 C212 222, 248 246, 252 298 Z" fill="url(#coatGrad)" />
+  <path d="M138 222 L160 256 L182 222 Z" fill="#f8fafc" />
+
+  <!-- Neck -->
+  <rect x="145" y="186" width="30" height="38" rx="14" fill="#f1cfb8" />
+
+  <!-- Face -->
+  <path d="M118 138 C118 106, 136 92, 160 92 C184 92, 202 106, 202 138 C202 170, 184 194, 160 194 C136 194, 118 170, 118 138 Z" fill="#f7dac4" />
+
+  <!-- Hair front fringe -->
+  <path d="M115 136 C116 102, 138 84, 162 84 C186 84, 205 104, 205 134 C196 116, 180 108, 164 112 C148 116, 132 114, 115 136 Z" fill="#0f172a" />
+
+  <!-- Facial features: minimalist calm expression -->
+  <g fill="#1e293b">
+    <circle cx="143" cy="144" r="3.5" />
+    <circle cx="177" cy="144" r="3.5" />
+  </g>
+  <path d="M134 134 Q143 130 151 134" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M169 134 Q177 130 186 134" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M150 166 Q160 173 170 166" fill="none" stroke="#9a5b48" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Minimal music / design emblem on lapel -->
+  <circle cx="196" cy="258" r="8" fill="#2563eb" />
+  <path d="M194 261 L194 253 L199 252 L199 259" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

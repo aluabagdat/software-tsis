@@ -1,0 +1,6 @@
+{
+  "name": "Bagdat Alua — Personal Portfolio",
+  "description": "Personal portfolio website of Bagdat Alua, Information Systems student at KBTU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

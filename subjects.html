@@ -4,39 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="meta.subjectsTitle">Subjects Completed — Bagdat Alua</title>
-    <meta name="description" data-i18n-content="meta.subjectsDescription" content="" />
-    <meta property="og:title" data-i18n-content="meta.subjectsTitle" content="" />
-    <meta property="og:description" data-i18n-content="meta.subjectsDescription" content="" />
+    <meta name="description" data-i18n-content="meta.subjectsDescription" content="Overview of completed university subjects: IT Audit, Gamification, Turkish, and Web Development." />
+    <meta property="og:title" data-i18n-content="meta.subjectsTitle" content="Subjects Completed — Bagdat Alua" />
+    <meta property="og:description" data-i18n-content="meta.subjectsDescription" content="Overview of completed university subjects: IT Audit, Gamification, Turkish, and Web Development." />
     <meta property="og:type" content="website" />
     <link rel="stylesheet" href="css/styles.css" />
     <script defer src="js/i18n.js"></script>
     <script defer src="js/main.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent"></a>
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Skip to main content</a>
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand-link" href="index.html" data-i18n="meta.siteName"></a>
+        <a class="brand-link" href="index.html" data-i18n="meta.siteName">Bagdat Alua</a>
 
-        <nav class="primary-nav" id="primary-nav" data-i18n-attr="aria-label:a11y.primaryNav">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:a11y.primaryNav">
           <ul class="nav-list">
-            <li><a class="nav-link" href="index.html" data-i18n="nav.home"></a></li>
-            <li><a class="nav-link" href="education.html" data-i18n="nav.education"></a></li>
-            <li><a class="nav-link" href="subjects.html" aria-current="page" data-i18n="nav.subjects"></a></li>
-            <li><a class="nav-link" href="projects.html" data-i18n="nav.projects"></a></li>
-            <li><a class="nav-link" href="hobbies.html" data-i18n="nav.hobbies"></a></li>
+            <li><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a class="nav-link" href="education.html" data-i18n="nav.education">Education</a></li>
+            <li><a class="nav-link" href="subjects.html" aria-current="page" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a class="nav-link" href="projects.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a class="nav-link" href="hobbies.html" data-i18n="nav.hobbies">Hobbies</a></li>
           </ul>
         </nav>
 
         <div class="header-controls">
-          <div class="lang-switcher" data-lang-switcher role="group" data-i18n-attr="aria-label:a11y.languageSwitcher"></div>
+          <div class="lang-switcher" data-lang-switcher role="group" aria-label="Header language selector" data-i18n-attr="aria-label:a11y.headerLanguageSwitcher"></div>
           <button
             type="button"
             class="nav-toggle"
             id="nav-toggle"
             aria-expanded="false"
             aria-controls="primary-nav"
+            aria-label="Open navigation menu"
             data-i18n-attr="aria-label:a11y.openMenu"
           >
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -50,39 +51,40 @@
     <main class="site-main" id="main-content">
       <div class="container">
         <header class="page-header" data-reveal>
-          <p class="kicker" data-i18n="subjects.kicker"></p>
-          <h1 class="page-title" data-i18n="subjects.title"></h1>
-          <p class="page-lead" data-i18n="subjects.lead"></p>
+          <p class="kicker" data-i18n="subjects.kicker">Coursework</p>
+          <h1 class="page-title" data-i18n="subjects.title">Subjects Completed</h1>
+          <p class="page-lead" data-i18n="subjects.lead">Selected university subjects completed so far and personal notes.</p>
         </header>
 
-        <section class="section-block" aria-label="Subjects list">
+        <section class="section-block" aria-labelledby="subjects-list-heading">
+          <h2 class="sr-only" id="subjects-list-heading" data-i18n="subjects.listHeading">Completed Subjects List</h2>
           <div class="card-grid card-grid--2">
             <article class="card" data-reveal>
               <p class="card-meta">01</p>
-              <h2 class="card-title" data-i18n="subjects.itAuditTitle"></h2>
-              <p class="card-text" data-i18n="subjects.itAuditDesc"></p>
-              <p class="todo-note" data-i18n="subjects.itAuditTodo"></p>
+              <h3 class="card-title" data-i18n="subjects.itAuditTitle">IT Audit</h3>
+              <p class="card-text" data-i18n="subjects.itAuditDesc">Examines methods for evaluating information systems, internal controls, security compliance, and operational risk.</p>
+              <p class="personal-note" data-i18n="subjects.itAuditNote">We worked through a range of real-life cases and situations.</p>
             </article>
 
             <article class="card" data-reveal>
               <p class="card-meta">02</p>
-              <h2 class="card-title" data-i18n="subjects.gamificationTitle"></h2>
-              <p class="card-text" data-i18n="subjects.gamificationDesc"></p>
-              <p class="todo-note" data-i18n="subjects.gamificationTodo"></p>
+              <h3 class="card-title" data-i18n="subjects.gamificationTitle">Gamification</h3>
+              <p class="card-text" data-i18n="subjects.gamificationDesc">Explores how game mechanics, feedback loops, and progression systems support engagement in non-game contexts.</p>
+              <p class="personal-note" data-i18n="subjects.gamificationNote">We studied cases of gamification in practice.</p>
             </article>
 
             <article class="card" data-reveal>
               <p class="card-meta">03</p>
-              <h2 class="card-title" data-i18n="subjects.turkishTitle"></h2>
-              <p class="card-text" data-i18n="subjects.turkishDesc"></p>
-              <p class="todo-note" data-i18n="subjects.turkishTodo"></p>
+              <h3 class="card-title" data-i18n="subjects.turkishTitle">Turkish</h3>
+              <p class="card-text" data-i18n="subjects.turkishDesc">Covers foundational Turkish vocabulary, grammar, pronunciation, and everyday communication skills.</p>
+              <p class="personal-note" data-i18n="subjects.turkishNote">My current level is about A2.</p>
             </article>
 
             <article class="card" data-reveal>
               <p class="card-meta">04</p>
-              <h2 class="card-title" data-i18n="subjects.webDevTitle"></h2>
-              <p class="card-text" data-i18n="subjects.webDevDesc"></p>
-              <p class="todo-note" data-i18n="subjects.webDevTodo"></p>
+              <h3 class="card-title" data-i18n="subjects.webDevTitle">Web Development</h3>
+              <p class="card-text" data-i18n="subjects.webDevDesc">Introduces building structured, responsive, and accessible web pages using core front-end standards.</p>
+              <p class="personal-note" data-i18n="subjects.webDevNote">With a team, I built SmartDorm, a dormitory booking project.</p>
             </article>
           </div>
         </section>
@@ -92,7 +94,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-top">
-          <span class="footer-brand" data-i18n="footer.copyright"></span>
+          <span class="footer-brand" data-i18n="footer.copyright">Bagdat Alua</span>
           <a
             class="telegram-link"
             href="https://t.me/aluashkb"
@@ -102,12 +104,12 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M21 4L3 11.5L9.5 14L17.5 8L11.5 15L11 20L14.5 16.5L18.5 19.5L21 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
             </svg>
-            <span data-i18n="footer.telegramLabel"></span>
+            <span data-i18n="footer.telegramLabel">Telegram</span>
             <span aria-hidden="true">·</span>
-            <span data-i18n="footer.telegramHandle"></span>
+            <span data-i18n="footer.telegramHandle">@aluashkb</span>
           </a>
         </div>
-        <p class="privacy-note" data-i18n="footer.privacy"></p>
+        <p class="privacy-note" data-i18n="footer.privacy">Privacy: This static site uses no forms, cookies, analytics, or data collection. Browser storage (localStorage and sessionStorage) is used only locally to remember your chosen language and cache translations.</p>
       </div>
     </footer>
   </body>

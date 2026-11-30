@@ -15,7 +15,7 @@
   "a11y": {
     "skipToContent": "본문으로 바로가기",
     "primaryNav": "기본 탐색 메뉴",
-    "languageSwitcher": "언어 선택",
+    "headerLanguageSwitcher": "상단 언어 선택",
     "openMenu": "메뉴 열기",
     "closeMenu": "메뉴 닫기",
     "avatarAlt": "Bagdat Alua 일러스트 아바타"
@@ -26,14 +26,6 @@
     "subjects": "과목",
     "projects": "프로젝트",
     "hobbies": "취미·성과"
-  },
-  "lang": {
-    "label": "언어",
-    "kk": "Қазақша",
-    "ru": "Русский",
-    "en": "English",
-    "tr": "Türkçe",
-    "ko": "한국어"
   },
   "home": {
     "kicker": "KBTU · SITE · 정보시스템 · 3학년",
@@ -46,9 +38,9 @@
     "cardEducationTitle": "학력 및 향후 계획",
     "cardEducationDesc": "KBTU 정보기술공학부(SITE), 알마티 제140 김나지움 학력 및 앱·게임 디자인과 개발 목표.",
     "cardSubjectsTitle": "이수 과목",
-    "cardSubjectsDesc": "IT 감사, 게이미피케이션, 터키어, 웹 개발 과목과 개인 소감 기록 공간.",
+    "cardSubjectsDesc": "IT 감사, 게이미피케이션, 터키어, 웹 개발 과목과 개인 메모.",
     "cardProjectsTitle": "프로젝트",
-    "cardProjectsDesc": "AI 보조 \"vibe coding\"으로 제작한 다국어 정적 포트폴리오 웹사이트와 향후 작업.",
+    "cardProjectsDesc": "이 다국어 정적 포트폴리오 웹사이트와 SmartDorm 팀 프로젝트.",
     "cardHobbiesTitle": "취미 및 성과",
     "cardHobbiesDesc": "Tumar Orchestra 회장 활동, 수상 경력, 음악학교 및 모델 에이전시 수료, 언어 학습, 드로잉."
   },
@@ -56,6 +48,7 @@
     "kicker": "학업 배경",
     "title": "학력 및 향후 계획",
     "lead": "현재 대학교 정보시스템 전공 과정과 알마티에서의 이전 학교 이력입니다.",
+    "detailsHeading": "학업 정보",
     "universityLabel": "대학교",
     "universityValue": "카자흐-영국 기술대학교 (KBTU)",
     "facultyLabel": "학부",
@@ -68,38 +61,39 @@
     "schoolValue": "알마티 무카갈리 마카타예프 제140 김나지움",
     "futureHeading": "향후 계획",
     "futureText": "앱 및 게임 디자이너 겸 개발자가 되는 것.",
-    "futureTodo": "TODO: 관심 있는 앱·게임 디자인 분야나 향후 학습 목표를 추가하세요."
+    "futureDetails": "UI/UX 디자인 역량을 키우고 모바일 애플리케이션 및 게임 개발을 배우며 저만의 디지털 프로젝트를 만들고 싶습니다."
   },
   "subjects": {
     "kicker": "교과 과정",
     "title": "이수 과목",
-    "lead": "지금까지 이수한 주요 대학 과목과 개인적으로 배운 점을 기록할 자리입니다.",
-    "todoLabel": "개인 메모",
+    "lead": "지금까지 이수한 주요 대학 과목과 개인 메모입니다.",
+    "listHeading": "이수 과목 목록",
     "itAuditTitle": "IT 감사 (IT Audit)",
     "itAuditDesc": "정보시스템 평가, 내부 통제, 보안 준수 및 운영 리스크 관리 방법을 다룹니다.",
-    "itAuditTodo": "다양한 실제 사례와 상황을 분석했습니다.",
+    "itAuditNote": "다양한 실제 사례와 상황을 분석했습니다.",
     "gamificationTitle": "게이미피케이션 (Gamification)",
     "gamificationDesc": "게임 메커니즘, 피드백 루프, 진행 시스템이 비게임 분야에서 참여를 이끄는 방식을 탐구합니다.",
-    "gamificationTodo": "게이미피케이션의 실제 적용 사례를 연구했습니다.",
+    "gamificationNote": "게이미피케이션의 실제 적용 사례를 연구했습니다.",
     "turkishTitle": "터키어 (Turkish)",
     "turkishDesc": "기초 터키어 어휘, 문법, 발음 및 일상 의사소통 능력을 다룹니다.",
-    "turkishTodo": "현재 수준은 약 A2입니다.",
+    "turkishNote": "현재 수준은 약 A2입니다.",
     "webDevTitle": "웹 개발 (Web Development)",
     "webDevDesc": "핵심 프론트엔드 표준을 활용해 구조화되고 반응형이며 접근성 높은 웹페이지를 제작하는 기초를 다룹니다.",
-    "webDevTodo": "팀과 함께 기숙사 예약 프로젝트 SmartDorm을 만들었습니다."
+    "webDevNote": "팀과 함께 기숙사 예약 프로젝트 SmartDorm을 만들었습니다."
   },
   "projects": {
     "kicker": "작업물",
     "title": "프로젝트",
-    "lead": "웹 디자인 및 개발 분야에서 진행한 작업과 예정된 프로젝트입니다.",
+    "lead": "이 포트폴리오와 SmartDorm 팀 프로젝트를 포함한 웹 디자인 및 개발 프로젝트입니다.",
+    "listHeading": "프로젝트 목록",
     "portfolioTitle": "개인 포트폴리오 웹사이트",
     "portfolioMeta": "HTML · CSS · Vanilla JavaScript · 5개 언어",
     "portfolioDesc": "AI 보조 \"vibe coding\"으로 제작한 다국어 지원 및 반응형 접근성을 갖춘 가벼운 정적 개인 웹사이트입니다.",
     "portfolioLink": "홈 페이지 열기",
-    "portfolioTodo": "TODO: 공개 후 안전한 저장소 링크와 제작 과정 메모를 추가하세요.",
-    "upcomingTitle": "SmartDorm",
-    "upcomingMeta": "팀 프로젝트 · Web Development 수업",
-    "upcomingDesc": "대학 기숙사를 위한 웹 프로젝트로, 거주자가 방, 식당 테이블, 도서관 좌석 등을 예약할 수 있습니다."
+    "portfolioProcess": "이 포트폴리오는 다국어 지원, 반응형 디자인, 접근성 및 개인정보 보호에 중점을 두고 AI 보조 vibe-coding 방식으로 개발되었습니다.",
+    "smartDormTitle": "SmartDorm",
+    "smartDormMeta": "팀 프로젝트 · Web Development 수업",
+    "smartDormDesc": "대학 기숙사를 위한 웹 프로젝트로, 거주자가 방, 식당 테이블, 도서관 좌석 등을 예약할 수 있습니다."
   },
   "hobbies": {
     "kicker": "교외 활동",
@@ -109,12 +103,13 @@
     "orchestraTitle": "Tumar Orchestra — KBTU",
     "orchestraRole": "대학교 오케스트라 회장",
     "orchestraDesc": "KBTU 대학교 오케스트라 \"Tumar Orchestra\"의 회장으로 활동하고 있습니다.",
-    "orchestraTodo": "2026년 초부터 회장을 맡고 있습니다. 오케스트라는 매년 약 400명 규모의 결산 연주회를 엽니다.",
+    "orchestraDetails": "2026년 초부터 회장을 맡고 있습니다. 오케스트라는 매년 약 400명 규모의 결산 연주회를 엽니다.",
     "achievementsHeading": "성과",
     "achBestStudentTitle": "2026 아시아 최고 학생상 (Best Student of Asia 2026)",
     "achBestStudentOrg": "\"Zhana Kazakhstan\" 공화국 혁신 센터 수여",
     "achAvantoTitle": "Avanto 모델 에이전시",
     "achAvantoDesc": "\"Avanto\" 모델 에이전시 과정을 수료했습니다.",
+    "achTchaikovskyMeta": "차이콥스키",
     "achTchaikovskyTitle": "차이콥스키 음악학교 (칼리지)",
     "achTchaikovskyDesc": "차이콥스키 명칭 음악학교(칼리지)를 졸업했습니다.",
     "hobbiesHeading": "취미",
@@ -122,12 +117,12 @@
     "hobbyLanguagesDesc": "한국어와 터키어.",
     "hobbyDrawingTitle": "드로잉",
     "hobbyDrawingDesc": "창작 드로잉 및 스케치.",
-    "hobbyDrawingTodo": "스케치를 그립니다."
+    "hobbyDrawingNote": "스케치를 그립니다."
   },
   "footer": {
     "telegramLabel": "Telegram",
     "telegramHandle": "@aluashkb",
-    "privacy": "개인정보 안내: 본 사이트에는 전화번호, 주소, 이메일, 성적, 신분증 번호 또는 문서가 게시되지 않습니다. 선택한 언어 설정만 브라우저에 저장됩니다.",
+    "privacy": "개인정보 보호: 이 정적 웹사이트는 입력 양식, 쿠키, 분석 도구나 개인정보 수집을 사용하지 않습니다. 브라우저 저장소(localStorage 및 sessionStorage)는 선택한 언어를 기억하고 번역을 로컬에 캐시하는 용도로만 사용됩니다.",
     "copyright": "Bagdat Alua"
   }
 }

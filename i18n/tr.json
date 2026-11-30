@@ -15,7 +15,7 @@
   "a11y": {
     "skipToContent": "Ana içeriğe geç",
     "primaryNav": "Ana gezinme",
-    "languageSwitcher": "Dil seçimi",
+    "headerLanguageSwitcher": "Üst menü dil seçimi",
     "openMenu": "Gezinme menüsünü aç",
     "closeMenu": "Gezinme menüsünü kapat",
     "avatarAlt": "Bagdat Alua için illüstrasyon avatarı"
@@ -26,14 +26,6 @@
     "subjects": "Dersler",
     "projects": "Projeler",
     "hobbies": "Hobiler"
-  },
-  "lang": {
-    "label": "Dil",
-    "kk": "Қазақша",
-    "ru": "Русский",
-    "en": "English",
-    "tr": "Türkçe",
-    "ko": "한국어"
   },
   "home": {
     "kicker": "KBTU · SITE · Bilgi Sistemleri · 3. Sınıf",
@@ -46,9 +38,9 @@
     "cardEducationTitle": "Eğitim ve Gelecek Planları",
     "cardEducationDesc": "KBTU, Bilgi Teknolojileri ve Mühendislik Okulu (SITE), 140 No'lu Gimnazyum ve uygulama ile oyun geliştirme hedefleri.",
     "cardSubjectsTitle": "Tamamlanan Dersler",
-    "cardSubjectsDesc": "BT Denetimi, Oyunlaştırma, Türkçe ve Web Geliştirme dersleri ile kişisel notlar için ayrılmış alan.",
+    "cardSubjectsDesc": "BT Denetimi, Oyunlaştırma, Türkçe ve Web Geliştirme dersleri ile kişisel notlar.",
     "cardProjectsTitle": "Projeler",
-    "cardProjectsDesc": "Yapay zekâ destekli \"vibe coding\" ile oluşturulan çok dilli statik portfolyo sitesi ve gelecek çalışmalar.",
+    "cardProjectsDesc": "Bu çok dilli statik portfolyo web sitesi ve SmartDorm ekip projesi.",
     "cardHobbiesTitle": "Hobiler ve Başarılar",
     "cardHobbiesDesc": "Tumar Orchestra başkanlığı, ödüller, müzik ve modellik eğitimi, diller ve çizim."
   },
@@ -56,6 +48,7 @@
     "kicker": "Akademik Geçmiş",
     "title": "Eğitim ve Gelecek Planları",
     "lead": "Bilgi Sistemleri alanındaki güncel üniversite eğitimi ve Almatı'daki lise öğrenimi.",
+    "detailsHeading": "Akademik Bilgiler",
     "universityLabel": "Üniversite",
     "universityValue": "Kazak-İngiliz Teknik Üniversitesi (KBTU)",
     "facultyLabel": "Fakülte",
@@ -68,38 +61,39 @@
     "schoolValue": "Almatı Mukagali Makatayev 140 No'lu Gimnazyum",
     "futureHeading": "Gelecek Planları",
     "futureText": "Uygulama ve oyun tasarımcısı ve geliştiricisi olmak.",
-    "futureTodo": "TODO: Uygulama ve oyun tasarımındaki özel ilgi alanlarını veya yaklaşan öğrenme hedeflerini ekleyin."
+    "futureDetails": "UI/UX tasarım becerilerimi geliştirmek, mobil uygulama ve oyun geliştirmeyi öğrenmek ve kendi dijital projelerimi üretmek istiyorum."
   },
   "subjects": {
     "kicker": "Ders Programı",
     "title": "Tamamlanan Dersler",
-    "lead": "Şimdiye kadar tamamlanan seçili üniversite dersleri ve kişisel değerlendirmeler için yer tutucular.",
-    "todoLabel": "Kişisel notlar",
+    "lead": "Şimdiye kadar tamamlanan seçili üniversite dersleri ve kişisel notlar.",
+    "listHeading": "Tamamlanan Dersler Listesi",
     "itAuditTitle": "BT Denetimi (IT Audit)",
     "itAuditDesc": "Bilgi sistemlerinin değerlendirilmesi, iç kontroller, güvenlik uyumluluğu ve operasyonel risk yönetimi yöntemlerini inceler.",
-    "itAuditTodo": "Gerçek hayattan çeşitli vakaları ve durumları inceledik.",
+    "itAuditNote": "Gerçek hayattan çeşitli vakaları ve durumları inceledik.",
     "gamificationTitle": "Oyunlaştırma (Gamification)",
     "gamificationDesc": "Oyun mekaniklerinin, geri bildirim döngülerinin ve ilerleme sistemlerinin oyun dışı alanlarda katılımı nasıl desteklediğini araştırır.",
-    "gamificationTodo": "Oyunlaştırmanın uygulamadaki vaka örneklerini inceledik.",
+    "gamificationNote": "Oyunlaştırmanın uygulamadaki vaka örneklerini inceledik.",
     "turkishTitle": "Türkçe",
     "turkishDesc": "Temel Türkçe kelime bilgisi, dil bilgisi, telaffuz ve günlük iletişim becerilerini kapsar.",
-    "turkishTodo": "Şu anki seviyem yaklaşık A2.",
+    "turkishNote": "Şu anki seviyem yaklaşık A2.",
     "webDevTitle": "Web Geliştirme",
     "webDevDesc": "Temel ön yüz standartlarını kullanarak düzenli, duyarlı ve erişilebilir web sayfaları oluşturmaya giriş sağlar.",
-    "webDevTodo": "Bir ekiple yurt rezervasyon projesi SmartDorm'u geliştirdik."
+    "webDevNote": "Bir ekiple yurt rezervasyon projesi SmartDorm'u geliştirdik."
   },
   "projects": {
     "kicker": "Çalışmalar",
     "title": "Projeler",
-    "lead": "Web tasarımı ve geliştirme alanındaki tamamlanan ve planlanan çalışmalar.",
+    "lead": "Bu portfolyo ve SmartDorm ekip projesi dâhil web tasarım ve geliştirme projeleri.",
+    "listHeading": "Proje Listesi",
     "portfolioTitle": "Kişisel Portfolyo Web Sitesi",
     "portfolioMeta": "HTML · CSS · Vanilla JavaScript · 5 Dil",
     "portfolioDesc": "Çok dilli desteğe ve erişilebilir duyarlı sayfalara sahip, yapay zekâ destekli \"vibe coding\" ile oluşturulmuş hafif statik kişisel web sitesi.",
     "portfolioLink": "Ana Sayfayı Aç",
-    "portfolioTodo": "TODO: Yayınlandıktan sonra güvenli kaynak deposu bağlantısını ve geliştirme sürecine dair kişisel notları ekleyin.",
-    "upcomingTitle": "SmartDorm",
-    "upcomingMeta": "Ekip projesi · Web Development dersi",
-    "upcomingDesc": "Üniversite yurdu için bir web projesi: öğrenciler oda, yemekhanede masa, kütüphanede yer ve daha fazlasını rezerve edebilir."
+    "portfolioProcess": "Bu portfolyo; çok dilli destek, duyarlı tasarım, erişilebilirlik ve gizliliğe özen gösterilerek yapay zekâ destekli vibe-coding yaklaşımıyla geliştirildi.",
+    "smartDormTitle": "SmartDorm",
+    "smartDormMeta": "Ekip projesi · Web Development dersi",
+    "smartDormDesc": "Üniversite yurdu için bir web projesi: öğrenciler oda, yemekhanede masa, kütüphanede yer ve daha fazlasını rezerve edebilir."
   },
   "hobbies": {
     "kicker": "Ders Dışı Yaşam",
@@ -109,12 +103,13 @@
     "orchestraTitle": "Tumar Orchestra — KBTU",
     "orchestraRole": "Üniversite orkestrası başkanı",
     "orchestraDesc": "KBTU üniversite orkestrası \"Tumar Orchestra\" başkanı olarak görev almak.",
-    "orchestraTodo": "2026 başından beri başkanım. Orkestra her yıl yaklaşık 400 kişilik büyük bir yıl sonu konseri verir.",
+    "orchestraDetails": "2026 başından beri başkanım. Orkestra her yıl yaklaşık 400 kişilik büyük bir yıl sonu konseri verir.",
     "achievementsHeading": "Başarılar",
     "achBestStudentTitle": "Asya'nın En İyi Öğrencisi 2026 (Best Student of Asia 2026)",
     "achBestStudentOrg": "\"Zhana Kazakhstan\" Cumhuriyet İnovasyon Merkezi tarafından verildi",
     "achAvantoTitle": "Avanto Modellik Ajansı",
     "achAvantoDesc": "\"Avanto\" modellik ajansından mezun oldu.",
+    "achTchaikovskyMeta": "Çaykovski",
     "achTchaikovskyTitle": "Çaykovski Müzik Okulu (Koleji)",
     "achTchaikovskyDesc": "Çaykovski adını taşıyan müzik okulundan (kolejden) mezun oldu.",
     "hobbiesHeading": "Hobiler",
@@ -122,12 +117,12 @@
     "hobbyLanguagesDesc": "Korece ve Türkçe.",
     "hobbyDrawingTitle": "Çizim",
     "hobbyDrawingDesc": "Yaratıcı çizim ve eskiz çalışmaları.",
-    "hobbyDrawingTodo": "Eskiz çiziyorum."
+    "hobbyDrawingNote": "Eskiz çiziyorum."
   },
   "footer": {
     "telegramLabel": "Telegram",
     "telegramHandle": "@aluashkb",
-    "privacy": "Gizlilik notu: Bu sitede telefon numarası, adres, e-posta, notlar, kimlik numarası veya belge yayımlanmaz. Tarayıcıda yalnızca seçtiğiniz dil tercihi saklanır.",
+    "privacy": "Gizlilik: Bu statik sitede form, çerez, analiz aracı veya veri toplama yoktur. Tarayıcı depolaması (localStorage ve sessionStorage) yalnızca seçtiğiniz dili hatırlamak ve çevirileri yerel olarak önbelleğe almak için kullanılır.",
     "copyright": "Bagdat Alua"
   }
 }

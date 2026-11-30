@@ -57,6 +57,14 @@
     });
   }
 
+  function revealAllImmediately(items) {
+    document.documentElement.classList.remove("js-enhanced");
+    items.forEach(function (el) {
+      el.style.removeProperty("--reveal-delay");
+      el.classList.add("is-visible");
+    });
+  }
+
   function setupScrollReveal() {
     var items = document.querySelectorAll("[data-reveal]");
     if (!items.length) {
@@ -68,47 +76,45 @@
       window.matchMedia("(prefers-reduced-motion: reduce)");
 
     if ((motionQuery && motionQuery.matches) || !("IntersectionObserver" in window)) {
-      items.forEach(function (el) {
-        el.classList.add("is-visible");
-      });
+      revealAllImmediately(items);
       return;
     }
 
-    applyStaggerDelays(items);
-    document.documentElement.classList.add("js-enhanced");
+    try {
+      applyStaggerDelays(items);
+      document.documentElement.classList.add("js-enhanced");
 
-    var observer = new IntersectionObserver(
-      function (entries, obs) {
-        var batchIndex = 0;
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            if (!entry.target.style.getPropertyValue("--reveal-delay")) {
-              entry.target.style.setProperty("--reveal-delay", Math.min(batchIndex * 60, 180) + "ms");
+      var observer = new IntersectionObserver(
+        function (entries, obs) {
+          var batchIndex = 0;
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              if (!entry.target.style.getPropertyValue("--reveal-delay")) {
+                entry.target.style.setProperty("--reveal-delay", Math.min(batchIndex * 60, 180) + "ms");
+              }
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+              batchIndex += 1;
             }
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
-            batchIndex += 1;
+          });
+        },
+        { threshold: 0.08, rootMargin: "0px 0px -20px 0px" }
+      );
+
+      items.forEach(function (el) {
+        observer.observe(el);
+      });
+
+      if (motionQuery && typeof motionQuery.addEventListener === "function") {
+        motionQuery.addEventListener("change", function (event) {
+          if (event.matches) {
+            revealAllImmediately(items);
+            observer.disconnect();
           }
         });
-      },
-      { threshold: 0.08, rootMargin: "0px 0px -20px 0px" }
-    );
-
-    items.forEach(function (el) {
-      observer.observe(el);
-    });
-
-    if (motionQuery && typeof motionQuery.addEventListener === "function") {
-      motionQuery.addEventListener("change", function (event) {
-        if (event.matches) {
-          document.documentElement.classList.remove("js-enhanced");
-          items.forEach(function (el) {
-            el.style.removeProperty("--reveal-delay");
-            el.classList.add("is-visible");
-          });
-          observer.disconnect();
-        }
-      });
+      }
+    } catch (_err) {
+      revealAllImmediately(items);
     }
   }
 

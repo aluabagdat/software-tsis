@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.homeTitle">Bagdat Alua — Personal Portfolio</title>
+    <meta name="description" data-i18n-content="meta.homeDescription" content="Personal portfolio website of Bagdat Alua, Information Systems student at KBTU." />
+    <meta property="og:title" data-i18n-content="meta.homeTitle" content="Bagdat Alua — Personal Portfolio" />
+    <meta property="og:description" data-i18n-content="meta.homeDescription" content="Personal portfolio website of Bagdat Alua, Information Systems student at KBTU." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-link" href="index.html" data-i18n="meta.siteName">Bagdat Alua</a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:a11y.primaryNav">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+            <li><a class="nav-link" href="education.html" data-i18n="nav.education">Education</a></li>
+            <li><a class="nav-link" href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a class="nav-link" href="projects.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a class="nav-link" href="hobbies.html" data-i18n="nav.hobbies">Hobbies</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <div class="lang-switcher" data-lang-switcher role="group" aria-label="Header language selector" data-i18n-attr="aria-label:a11y.headerLanguageSwitcher"></div>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Open navigation menu"
+            data-i18n-attr="aria-label:a11y.openMenu"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-main" id="main-content">
+      <div class="container">
+        <section class="hero-split" aria-labelledby="hero-heading">
+          <div class="hero-content" data-reveal>
+            <p class="kicker" data-i18n="home.kicker">KBTU · SITE · Information Systems · Year 3</p>
+            <h1 class="page-title" id="hero-heading" data-i18n="home.headline">Bagdat Alua</h1>
+            <p class="page-lead" data-i18n="home.intro">Third-year Information Systems student at the Kazakh-British Technical University (KBTU), School of Information Technology and Engineering (SITE).</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="education.html" data-i18n="home.ctaEducation">Education &amp; Future Plans</a>
+              <a class="btn btn-secondary" href="projects.html" data-i18n="home.ctaProjects">View Projects</a>
+            </div>
+
+            <div class="hero-lang-box">
+              <span class="hero-lang-label" id="hero-lang-prompt" data-i18n="home.langPrompt">Choose your preferred language</span>
+              <div class="lang-switcher lang-switcher--hero" data-lang-switcher role="group" aria-labelledby="hero-lang-prompt"></div>
+            </div>
+          </div>
+
+          <div class="hero-media" data-reveal>
+            <div class="avatar-frame">
+              <img
+                class="avatar-img"
+                src="assets/avatar.svg"
+                width="320"
+                height="320"
+                alt="Illustrated portrait avatar of Bagdat Alua"
+                data-i18n-attr="alt:a11y.avatarAlt"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block" aria-labelledby="overview-heading">
+          <h2 class="section-heading" id="overview-heading" data-i18n="home.overviewHeading">Portfolio Sections</h2>
+          <div class="card-grid card-grid--2">
+            <a class="card card-interactive card-link-wrap" href="education.html" data-reveal>
+              <h3 class="card-title" data-i18n="home.cardEducationTitle">Education &amp; Future Plans</h3>
+              <p class="card-text" data-i18n="home.cardEducationDesc">KBTU, School of Information Technology and Engineering (SITE), Gymnasium No. 140, and goals in app and game design and development.</p>
+            </a>
+
+            <a class="card card-interactive card-link-wrap" href="subjects.html" data-reveal>
+              <h3 class="card-title" data-i18n="home.cardSubjectsTitle">Subjects Completed</h3>
+              <p class="card-text" data-i18n="home.cardSubjectsDesc">IT Audit, Gamification, Turkish, and Web Development, along with personal notes.</p>
+            </a>
+
+            <a class="card card-interactive card-link-wrap" href="projects.html" data-reveal>
+              <h3 class="card-title" data-i18n="home.cardProjectsTitle">Projects</h3>
+              <p class="card-text" data-i18n="home.cardProjectsDesc">This multilingual static portfolio website and the SmartDorm team project.</p>
+            </a>
+
+            <a class="card card-interactive card-link-wrap" href="hobbies.html" data-reveal>
+              <h3 class="card-title" data-i18n="home.cardHobbiesTitle">Hobbies &amp; Achievements</h3>
+              <p class="card-text" data-i18n="home.cardHobbiesDesc">Tumar Orchestra leadership, awards, music and modeling graduation, languages, and drawing.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-top">
+          <span class="footer-brand" data-i18n="footer.copyright">Bagdat Alua</span>
+          <a
+            class="telegram-link"
+            href="https://t.me/aluashkb"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 4L3 11.5L9.5 14L17.5 8L11.5 15L11 20L14.5 16.5L18.5 19.5L21 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+            <span data-i18n="footer.telegramLabel">Telegram</span>
+            <span aria-hidden="true">·</span>
+            <span data-i18n="footer.telegramHandle">@aluashkb</span>
+          </a>
+        </div>
+        <p class="privacy-note" data-i18n="footer.privacy">Privacy: This static site uses no forms, cookies, analytics, or data collection. Browser storage (localStorage and sessionStorage) is used only locally to remember your chosen language and cache translations.</p>
+      </div>
+    </footer>
+  </body>
+</html>

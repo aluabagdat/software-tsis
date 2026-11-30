@@ -4,39 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="meta.projectsTitle">Projects — Bagdat Alua</title>
-    <meta name="description" data-i18n-content="meta.projectsDescription" content="" />
-    <meta property="og:title" data-i18n-content="meta.projectsTitle" content="" />
-    <meta property="og:description" data-i18n-content="meta.projectsDescription" content="" />
+    <meta name="description" data-i18n-content="meta.projectsDescription" content="Projects by Bagdat Alua, including this static multilingual personal portfolio website." />
+    <meta property="og:title" data-i18n-content="meta.projectsTitle" content="Projects — Bagdat Alua" />
+    <meta property="og:description" data-i18n-content="meta.projectsDescription" content="Projects by Bagdat Alua, including this static multilingual personal portfolio website." />
     <meta property="og:type" content="website" />
     <link rel="stylesheet" href="css/styles.css" />
     <script defer src="js/i18n.js"></script>
     <script defer src="js/main.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent"></a>
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Skip to main content</a>
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand-link" href="index.html" data-i18n="meta.siteName"></a>
+        <a class="brand-link" href="index.html" data-i18n="meta.siteName">Bagdat Alua</a>
 
-        <nav class="primary-nav" id="primary-nav" data-i18n-attr="aria-label:a11y.primaryNav">
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-attr="aria-label:a11y.primaryNav">
           <ul class="nav-list">
-            <li><a class="nav-link" href="index.html" data-i18n="nav.home"></a></li>
-            <li><a class="nav-link" href="education.html" data-i18n="nav.education"></a></li>
-            <li><a class="nav-link" href="subjects.html" data-i18n="nav.subjects"></a></li>
-            <li><a class="nav-link" href="projects.html" aria-current="page" data-i18n="nav.projects"></a></li>
-            <li><a class="nav-link" href="hobbies.html" data-i18n="nav.hobbies"></a></li>
+            <li><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a class="nav-link" href="education.html" data-i18n="nav.education">Education</a></li>
+            <li><a class="nav-link" href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+            <li><a class="nav-link" href="projects.html" aria-current="page" data-i18n="nav.projects">Projects</a></li>
+            <li><a class="nav-link" href="hobbies.html" data-i18n="nav.hobbies">Hobbies</a></li>
           </ul>
         </nav>
 
         <div class="header-controls">
-          <div class="lang-switcher" data-lang-switcher role="group" data-i18n-attr="aria-label:a11y.languageSwitcher"></div>
+          <div class="lang-switcher" data-lang-switcher role="group" aria-label="Header language selector" data-i18n-attr="aria-label:a11y.headerLanguageSwitcher"></div>
           <button
             type="button"
             class="nav-toggle"
             id="nav-toggle"
             aria-expanded="false"
             aria-controls="primary-nav"
+            aria-label="Open navigation menu"
             data-i18n-attr="aria-label:a11y.openMenu"
           >
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -50,27 +51,28 @@
     <main class="site-main" id="main-content">
       <div class="container">
         <header class="page-header" data-reveal>
-          <p class="kicker" data-i18n="projects.kicker"></p>
-          <h1 class="page-title" data-i18n="projects.title"></h1>
-          <p class="page-lead" data-i18n="projects.lead"></p>
+          <p class="kicker" data-i18n="projects.kicker">Work</p>
+          <h1 class="page-title" data-i18n="projects.title">Projects</h1>
+          <p class="page-lead" data-i18n="projects.lead">Web design and development projects, including this portfolio and the SmartDorm team project.</p>
         </header>
 
-        <section class="section-block" aria-label="Projects list">
+        <section class="section-block" aria-labelledby="projects-list-heading">
+          <h2 class="sr-only" id="projects-list-heading" data-i18n="projects.listHeading">Project List</h2>
           <div class="card-grid card-grid--2">
             <article class="card" data-reveal>
-              <p class="card-meta" data-i18n="projects.portfolioMeta"></p>
-              <h2 class="card-title" data-i18n="projects.portfolioTitle"></h2>
-              <p class="card-text" data-i18n="projects.portfolioDesc"></p>
-              <p class="todo-note" data-i18n="projects.portfolioTodo"></p>
+              <p class="card-meta" data-i18n="projects.portfolioMeta">HTML · CSS · Vanilla JavaScript · 5 Languages</p>
+              <h3 class="card-title" data-i18n="projects.portfolioTitle">Personal Portfolio Website</h3>
+              <p class="card-text" data-i18n="projects.portfolioDesc">This personal website, built with AI-assisted &quot;vibe coding&quot; as a lightweight static site with multi-language support and accessible responsive pages.</p>
+              <p class="personal-note" data-i18n="projects.portfolioProcess">This portfolio was developed using an AI-assisted vibe-coding approach, with attention to multilingual support, responsive design, accessibility, and privacy.</p>
               <div class="card-actions">
-                <a class="btn btn-secondary" href="index.html" data-i18n="projects.portfolioLink"></a>
+                <a class="btn btn-secondary" href="index.html" data-i18n="projects.portfolioLink">Open Home Page</a>
               </div>
             </article>
 
             <article class="card" data-reveal>
-              <p class="card-meta" data-i18n="projects.upcomingMeta"></p>
-              <h2 class="card-title" data-i18n="projects.upcomingTitle"></h2>
-              <p class="todo-note" data-i18n="projects.upcomingDesc"></p>
+              <p class="card-meta" data-i18n="projects.smartDormMeta">Team project · Web Development course</p>
+              <h3 class="card-title" data-i18n="projects.smartDormTitle">SmartDorm</h3>
+              <p class="card-text" data-i18n="projects.smartDormDesc">A web project for a university dormitory where residents can book rooms, a table in the canteen, a place in the library and more.</p>
             </article>
           </div>
         </section>
@@ -80,7 +82,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-top">
-          <span class="footer-brand" data-i18n="footer.copyright"></span>
+          <span class="footer-brand" data-i18n="footer.copyright">Bagdat Alua</span>
           <a
             class="telegram-link"
             href="https://t.me/aluashkb"
@@ -90,12 +92,12 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M21 4L3 11.5L9.5 14L17.5 8L11.5 15L11 20L14.5 16.5L18.5 19.5L21 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
             </svg>
-            <span data-i18n="footer.telegramLabel"></span>
+            <span data-i18n="footer.telegramLabel">Telegram</span>
             <span aria-hidden="true">·</span>
-            <span data-i18n="footer.telegramHandle"></span>
+            <span data-i18n="footer.telegramHandle">@aluashkb</span>
           </a>
         </div>
-        <p class="privacy-note" data-i18n="footer.privacy"></p>
+        <p class="privacy-note" data-i18n="footer.privacy">Privacy: This static site uses no forms, cookies, analytics, or data collection. Browser storage (localStorage and sessionStorage) is used only locally to remember your chosen language and cache translations.</p>
       </div>
     </footer>
   </body>

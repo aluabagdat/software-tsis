@@ -4,7 +4,7 @@
     "homeTitle": "Bagdat Alua — Personal Portfolio",
     "homeDescription": "Personal portfolio website of Bagdat Alua, Information Systems student at KBTU.",
     "educationTitle": "Education & Future Plans — Bagdat Alua",
-    "educationDescription": "Academic background at KBTU (SITE, Information Systems, Year 3), Gymnasium No. 140, and future plans in app and game design and development.",
+    "educationDescription": "Academic background at KBTU (SITE, Information Systems, Year 3), Gymnasium No. 140 named after Mukagali Makataev, and future plans in app and game design and development.",
     "subjectsTitle": "Subjects Completed — Bagdat Alua",
     "subjectsDescription": "Overview of completed university subjects: IT Audit, Gamification, Turkish, and Web Development.",
     "projectsTitle": "Projects — Bagdat Alua",
@@ -15,7 +15,7 @@
   "a11y": {
     "skipToContent": "Skip to main content",
     "primaryNav": "Primary navigation",
-    "languageSwitcher": "Language selector",
+    "headerLanguageSwitcher": "Header language selector",
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu",
     "avatarAlt": "Illustrated portrait avatar of Bagdat Alua"
@@ -26,14 +26,6 @@
     "subjects": "Subjects",
     "projects": "Projects",
     "hobbies": "Hobbies"
-  },
-  "lang": {
-    "label": "Language",
-    "kk": "Қазақша",
-    "ru": "Русский",
-    "en": "English",
-    "tr": "Türkçe",
-    "ko": "한국어"
   },
   "home": {
     "kicker": "KBTU · SITE · Information Systems · Year 3",
@@ -46,9 +38,9 @@
     "cardEducationTitle": "Education & Future Plans",
     "cardEducationDesc": "KBTU, School of Information Technology and Engineering (SITE), Gymnasium No. 140, and goals in app and game design and development.",
     "cardSubjectsTitle": "Subjects Completed",
-    "cardSubjectsDesc": "IT Audit, Gamification, Turkish, and Web Development, with space for personal reflections.",
+    "cardSubjectsDesc": "IT Audit, Gamification, Turkish, and Web Development, along with personal notes.",
     "cardProjectsTitle": "Projects",
-    "cardProjectsDesc": "This multilingual static portfolio website built with AI-assisted \"vibe coding\" and upcoming work.",
+    "cardProjectsDesc": "This multilingual static portfolio website and the SmartDorm team project.",
     "cardHobbiesTitle": "Hobbies & Achievements",
     "cardHobbiesDesc": "Tumar Orchestra leadership, awards, music and modeling graduation, languages, and drawing."
   },
@@ -56,6 +48,7 @@
     "kicker": "Academic Background",
     "title": "Education & Future Plans",
     "lead": "Current university studies in Information Systems and prior secondary education in Almaty.",
+    "detailsHeading": "Academic Details",
     "universityLabel": "University",
     "universityValue": "Kazakh-British Technical University (KBTU)",
     "facultyLabel": "Faculty",
@@ -68,38 +61,39 @@
     "schoolValue": "Gymnasium No. 140 named after Mukagali Makataev, Almaty",
     "futureHeading": "Future Plans",
     "futureText": "Become a designer and developer of apps and games.",
-    "futureTodo": "TODO: Add specific areas of interest in app and game design or upcoming learning milestones."
+    "futureDetails": "I want to develop my UI/UX design skills, learn mobile application and game development, and create my own digital projects."
   },
   "subjects": {
     "kicker": "Coursework",
     "title": "Subjects Completed",
-    "lead": "Selected university subjects completed so far, with placeholders for personal takeaways.",
-    "todoLabel": "Personal notes",
+    "lead": "Selected university subjects completed so far and personal notes.",
     "itAuditTitle": "IT Audit",
     "itAuditDesc": "Examines methods for evaluating information systems, internal controls, security compliance, and operational risk.",
-    "itAuditTodo": "We worked through a range of real-life cases and situations.",
+    "itAuditNote": "We worked through a range of real-life cases and situations.",
     "gamificationTitle": "Gamification",
     "gamificationDesc": "Explores how game mechanics, feedback loops, and progression systems support engagement in non-game contexts.",
-    "gamificationTodo": "We studied cases of gamification in practice.",
+    "gamificationNote": "We studied cases of gamification in practice.",
     "turkishTitle": "Turkish",
     "turkishDesc": "Covers foundational Turkish vocabulary, grammar, pronunciation, and everyday communication skills.",
-    "turkishTodo": "My current level is about A2.",
+    "turkishNote": "My current level is about A2.",
     "webDevTitle": "Web Development",
     "webDevDesc": "Introduces building structured, responsive, and accessible web pages using core front-end standards.",
-    "webDevTodo": "With a team, I built SmartDorm, a dormitory booking project."
+    "webDevNote": "With a team, I built SmartDorm, a dormitory booking project.",
+    "listHeading": "Completed Subjects List"
   },
   "projects": {
     "kicker": "Work",
     "title": "Projects",
-    "lead": "Completed and upcoming work in web design and development.",
+    "lead": "Web design and development projects, including this portfolio and the SmartDorm team project.",
+    "listHeading": "Project List",
     "portfolioTitle": "Personal Portfolio Website",
     "portfolioMeta": "HTML · CSS · Vanilla JavaScript · 5 Languages",
     "portfolioDesc": "This personal website, built with AI-assisted \"vibe coding\" as a lightweight static site with multi-language support and accessible responsive pages.",
     "portfolioLink": "Open Home Page",
-    "portfolioTodo": "TODO: Add a safe source repository link once published and personal notes on the build process.",
-    "upcomingTitle": "SmartDorm",
-    "upcomingMeta": "Team project · Web Development course",
-    "upcomingDesc": "A web project for a university dormitory where residents can book rooms, a table in the canteen, a place in the library and more." 
+    "portfolioProcess": "This portfolio was developed using an AI-assisted vibe-coding approach, with attention to multilingual support, responsive design, accessibility, and privacy.",
+    "smartDormTitle": "SmartDorm",
+    "smartDormMeta": "Team project · Web Development course",
+    "smartDormDesc": "A web project for a university dormitory where residents can book rooms, a table in the canteen, a place in the library and more."
   },
   "hobbies": {
     "kicker": "Life Beyond Class",
@@ -109,12 +103,13 @@
     "orchestraTitle": "Tumar Orchestra — KBTU",
     "orchestraRole": "President of the university orchestra",
     "orchestraDesc": "Serving as President of the KBTU university orchestra \"Tumar Orchestra\".",
-    "orchestraTodo": "President since early 2026. Every year the orchestra gives a large reporting concert for about 400 people.",
+    "orchestraDetails": "President since early 2026. Every year the orchestra gives a large reporting concert for about 400 people.",
     "achievementsHeading": "Achievements",
     "achBestStudentTitle": "Best Student of Asia 2026",
     "achBestStudentOrg": "Awarded by Republican Innovation Center \"Zhana Kazakhstan\"",
     "achAvantoTitle": "Avanto Modeling Agency",
     "achAvantoDesc": "Graduated from the modeling agency \"Avanto\".",
+    "achTchaikovskyMeta": "Tchaikovsky",
     "achTchaikovskyTitle": "Music School (College named after Tchaikovsky)",
     "achTchaikovskyDesc": "Graduated from the music school (college named after Tchaikovsky).",
     "hobbiesHeading": "Hobbies",
@@ -122,12 +117,12 @@
     "hobbyLanguagesDesc": "Korean and Turkish.",
     "hobbyDrawingTitle": "Drawing",
     "hobbyDrawingDesc": "Creative drawing and visual sketching.",
-    "hobbyDrawingTodo": "I draw sketches."
+    "hobbyDrawingNote": "I draw sketches."
   },
   "footer": {
     "telegramLabel": "Telegram",
     "telegramHandle": "@aluashkb",
-    "privacy": "Privacy note: No phone numbers, addresses, emails, grades, ID numbers, or documents are published on this site. Only your language preference is saved in browser storage.",
+    "privacy": "Privacy: This static site uses no forms, cookies, analytics, or data collection. Browser storage (localStorage and sessionStorage) is used only locally to remember your chosen language and cache translations.",
     "copyright": "Bagdat Alua"
   }
 }

@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as Page / i18n.js
+    participant Storage as Browser storage
+    participant JSON as Translation JSON
+    Visitor->>Page: Select language
+    Page->>Storage: Read cached dictionary
+    alt Cached dictionary available
+        Storage-->>Page: Dictionary
+    else Cache miss
+        Page->>JSON: Fetch dictionary with timeout
+        alt Valid response
+            JSON-->>Page: Valid dictionary
+            Page->>Storage: Cache dictionary
+        else Failure or invalid response
+            Page->>Page: Apply English fallback
+        end
+    end
+    Page->>Storage: Save effective language preference
+    Page-->>Visitor: Render content, metadata and lang

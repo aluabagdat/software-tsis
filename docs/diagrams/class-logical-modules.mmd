@@ -1,0 +1,28 @@
+classDiagram
+    class Page {
+        HTML markup
+        data-i18n bindings
+    }
+    class NavigationController {
+        main.js
+        menu and reveal behavior
+    }
+    class TranslationController {
+        i18n.js
+        language selection and fallback
+    }
+    class Styles {
+        styles.css
+        responsive and reduced motion
+    }
+    class Dictionary {
+        i18n JSON resources
+    }
+    class BrowserStorage {
+        localStorage and sessionStorage
+    }
+    Page --> NavigationController
+    Page --> TranslationController
+    Page --> Styles
+    TranslationController --> Dictionary
+    TranslationController --> BrowserStorage
